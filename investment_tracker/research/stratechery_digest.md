@@ -1,6 +1,6 @@
-# Stratechery scan - 2026-12-10
+# Stratechery scan - 2026-12-11
 
-3006 posts indexed from stratechery.com. Scores weight matches on our companies and themes (`config/stratechery_watch.yaml`); titles count most. Paid Updates are scored on title + teaser only.
+3008 posts indexed from stratechery.com. Scores weight matches on our companies and themes (`config/stratechery_watch.yaml`); titles count most. Paid Updates are scored on title + teaser only.
 
 ## New since the last scan
 
@@ -60,7 +60,7 @@
 - 2026-02-10 **[Amazon Earnings, CapEx Concerns, Commodity AI](https://stratechery.com/2026/amazon-earnings-capex-concerns-commodity-ai/)** - score 15, paid Update, teaser only; relates to GOOGL, GOOGL;H1
 - 2026-01-13 **[Apple and Gemini, Foundation vs. Aggregation, Universal Commerce Protocol](https://stratechery.com/2026/apple-and-gemini-foundation-vs-aggregation-universal-commerce-protocol/)** - score 15, paid Update, teaser only; relates to GOOGL, GOOGL;H1
 - 2026-04-14 **[OpenAI’s Memos, Frontier, Amazon and Anthropic](https://stratechery.com/2026/openais-memos-frontier-amazon-and-anthropic/)** - score 14.8, paid Update, teaser only; relates to AVGO;GOOGL;H1
-- 2026-11-18 **[Nvidia Earnings; Office Convergence; OS Wars, AI Edition](https://stratechery.com/2026/nvidia-earnings-office-convergence-os-wars-ai-edition/)** - score 14, paid Update, teaser only; relates to NVDA, AVGO;GOOGL;H1;NVDA
+- 2026-09-30 **[OpenAI Dev Day, Dot and OpenAI’s Product Transition, Sign In With ChatGPT](https://stratechery.com/2026/openai-dev-day-dot-and-openais-product-transition-sign-in-with-chatgpt/)** - score 14, paid Update, teaser only; relates to AVGO;GOOGL;H1
 
 ## Older background (top 15)
 
@@ -76,6 +76,6 @@
 - 2024-05-23 **[Interviews with Microsoft CEO Satya Nadella and CTO Kevin Scott About the AI Platform Shift](https://stratechery.com/2024/interviews-with-microsoft-ceo-satya-nadella-and-cto-kevin-scott-about-the-ai-platform-shift/)** - score 57.8, free, full text; relates to GOOGL;NVDA, AVGO;GOOGL;H1;H2;NVDA;SPCX;TSLA
 - 2025-04-17 **[An Interview with Dan Kim and Hassan Khan About CHIPS](https://stratechery.com/2025/an-interview-with-dan-kim-and-hassan-khan-about-chips/)** - score 57.2, free, full text; relates to 000660.KS;ASML;NVDA;TSM, 000660.KS;ASML;H1;H2;NVDA;TSM
 - 2020-09-15 **[Nvidia’s Integration Dreams](https://stratechery.com/2020/nvidias-integration-dreams/)** - score 56.3, free, full text; relates to NVDA;TSM, GOOGL;H1;H2;NVDA;SPCX;TSLA;TSM
-- 2024-05-29 **[AI Integration and Modularization](https://stratechery.com/2024/ai-integration-and-modularization/)** - score 56, free, full text; relates to GOOGL;NVDA, AVGO;GOOGL;H1;NVDA;SPCX;TSLA
 - 2024-02-26 **[Gemini and Google’s Culture](https://stratechery.com/2024/gemini-and-googles-culture/)** - score 56, free, full text; relates to GOOGL, AVGO;GOOGL;H1
+- 2024-05-29 **[AI Integration and Modularization](https://stratechery.com/2024/ai-integration-and-modularization/)** - score 56, free, full text; relates to GOOGL;NVDA, AVGO;GOOGL;H1;NVDA;SPCX;TSLA
 - 2025-11-05 **[The Benefits of Bubbles](https://stratechery.com/2025/the-benefits-of-bubbles/)** - score 55.7, free, full text; relates to GOOGL;NVDA;TSM, AVGO;BWXT;CCJ;GOOGL;H1;H2;LEU;NVDA;OKLO;SMR;STDN;TSM;XE
