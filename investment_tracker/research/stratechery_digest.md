@@ -1,4 +1,4 @@
-# Stratechery scan - 2026-12-11
+# Stratechery scan - 2026-12-12
 
 3008 posts indexed from stratechery.com. Scores weight matches on our companies and themes (`config/stratechery_watch.yaml`); titles count most. Paid Updates are scored on title + teaser only.
 
@@ -32,7 +32,7 @@
 - 2026-05-11 **[The Inference Shift](https://stratechery.com/2026/the-inference-shift/)** - score 40.6, free, full text; relates to NVDA;SPCX, AVGO;GOOGL;H1;H2;NVDA;SPCX;TSLA
 - 2026-10-29 **[An Interview with Palantir CTO Shyam Sankar About the AI Religious War](https://stratechery.com/2026/an-interview-with-palantir-cto-shyam-sankar-about-the-ai-religious-war/)** - score 39.5, free, full text; relates to GOOGL;NVDA, AVGO;BWXT;CCJ;GOOGL;H1;H2;LEU;NVDA;OKLO;SMR;SPCX;STDN;TSLA;XE;defense
 - 2026-03-31 **[Apple’s 50 Years of Integration](https://stratechery.com/2026/apples-50-years-of-integration/)** - score 39.5, free, full text; relates to GOOGL;NVDA, AVGO;GOOGL;H1;NVDA
-- 2026-09-04 **[An Interview with OpenAI President Greg Brockman About Astra and Alignment](https://stratechery.com/2026/an-interview-with-openai-president-greg-brockman-about-astra-and-alignment/)** - score 39, free, full text; relates to NVDA, AVGO;GOOGL;H1;NVDA
+- 2026-09-21 **[Frontier Overhangs](https://stratechery.com/2026/frontier-overhangs/)** - score 39, free, full text; relates to GOOGL;NVDA, AVGO;GOOGL;H1;H2;NVDA;SPCX;TSLA
 
 ## Paid Updates, last 12 months (top 25; scored on title + teaser)
 
