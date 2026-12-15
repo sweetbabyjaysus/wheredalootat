@@ -1,6 +1,6 @@
-# Stratechery scan - 2026-12-14
+# Stratechery scan - 2026-12-15
 
-3009 posts indexed from stratechery.com. Scores weight matches on our companies and themes (`config/stratechery_watch.yaml`); titles count most. Paid Updates are scored on title + teaser only.
+3010 posts indexed from stratechery.com. Scores weight matches on our companies and themes (`config/stratechery_watch.yaml`); titles count most. Paid Updates are scored on title + teaser only.
 
 ## New since the last scan
 
@@ -48,11 +48,10 @@
 - 2026-06-17 **[The State of Fable, The Jailbreak Problem, SpaceX Acquires Cursor](https://stratechery.com/2026/the-state-of-fable-the-jailbreak-problem-spacex-acquires-cursor/)** - score 23, paid Update, teaser only; relates to SPCX, AVGO;GOOGL;H1;SPCX;TSLA
 - 2026-10-27 **[Anthropic S-1, The Cost of Compute, Who Is Paying?](https://stratechery.com/2026/anthropic-s-1-the-cost-of-compute-who-is-paying/)** - score 22, paid Update, teaser only; relates to AVGO;GOOGL;H1;H2
 - 2026-04-20 **[TSMC Earnings, New N3 Fabs, The Nvidia Ramp](https://stratechery.com/2026/tsmc-earnings-new-n3-fabs-the-nvidia-ramp/)** - score 21, paid Update, teaser only; relates to NVDA;TSM, NVDA;TSM
-- 2025-12-15 **[Disney and OpenAI, Totems in an AI World, Google Versus the World](https://stratechery.com/2025/disney-and-openai-totems-in-an-ai-world-google-versus-the-world/)** - score 20.8, paid Update, teaser only; relates to GOOGL, AVGO;GOOGL;H1
-- 2026-10-13 **[SpaceX Buys More Spectrum, Musk and Market Structure, Distributed Cellular](https://stratechery.com/2026/spacex-buys-more-spectrum-musk-and-market-structure-distributed-cellular/)** - score 20, paid Update, teaser only; relates to SPCX, GOOGL;SPCX;TSLA
 - 2026-03-04 **[Anthropic’s Skyrocketing Revenue, A Contract Compromise?, Nvidia Earnings](https://stratechery.com/2026/anthropics-skyrocketing-revenue-a-contract-compromise-nvidia-earnings/)** - score 20, paid Update, teaser only; relates to NVDA, AVGO;GOOGL;H1;NVDA
-- 2026-11-06 **[Sharp Tech on Video: The U.S. Votes on Data Centers, Implications for Big Tech, Google’s Response to AI](https://stratechery.com/2026/sharp-tech-on-video-the-u-s-votes-on-data-centers-implications-for-big-tech-googles-response-to-ai/)** - score 18, paid Update, teaser only; relates to GOOGL, GOOGL;H1
+- 2026-10-13 **[SpaceX Buys More Spectrum, Musk and Market Structure, Distributed Cellular](https://stratechery.com/2026/spacex-buys-more-spectrum-musk-and-market-structure-distributed-cellular/)** - score 20, paid Update, teaser only; relates to SPCX, GOOGL;SPCX;TSLA
 - 2026-09-01 **[Nvidia Earnings, Dollars Per Gigawatt, Open and Hugging Face](https://stratechery.com/2026/nvidia-earnings-dollars-per-gigawatt-open-and-hugging-face/)** - score 18, paid Update, teaser only; relates to NVDA, H1;NVDA
+- 2026-11-06 **[Sharp Tech on Video: The U.S. Votes on Data Centers, Implications for Big Tech, Google’s Response to AI](https://stratechery.com/2026/sharp-tech-on-video-the-u-s-votes-on-data-centers-implications-for-big-tech-googles-response-to-ai/)** - score 18, paid Update, teaser only; relates to GOOGL, GOOGL;H1
 - 2026-04-22 **[John Ternus and Apple’s Hardware-Defined Future, SpaceXAI and Cursor](https://stratechery.com/2026/john-ternus-and-apples-hardware-defined-future-spacexai-and-cursor/)** - score 17.8, paid Update, teaser only; relates to SPCX, GOOGL;SPCX;TSLA
 - 2026-11-02 **[Google Earnings, Facebook Déjà Vu, The Agent Play](https://stratechery.com/2026/google-earnings-facebook-deja-vu-the-agent-play/)** - score 17.5, paid Update, teaser only; relates to GOOGL, GOOGL;H1
 - 2026-08-05 **[Google Earnings, The Frontier Case, Amazon Earnings](https://stratechery.com/2026/google-earnings-the-frontier-case-amazon-earnings/)** - score 17, paid Update, teaser only; relates to GOOGL, AVGO;GOOGL;H1
@@ -61,6 +60,7 @@
 - 2026-01-13 **[Apple and Gemini, Foundation vs. Aggregation, Universal Commerce Protocol](https://stratechery.com/2026/apple-and-gemini-foundation-vs-aggregation-universal-commerce-protocol/)** - score 15, paid Update, teaser only; relates to GOOGL, GOOGL;H1
 - 2026-04-14 **[OpenAI’s Memos, Frontier, Amazon and Anthropic](https://stratechery.com/2026/openais-memos-frontier-amazon-and-anthropic/)** - score 14.8, paid Update, teaser only; relates to AVGO;GOOGL;H1
 - 2026-09-30 **[OpenAI Dev Day, Dot and OpenAI’s Product Transition, Sign In With ChatGPT](https://stratechery.com/2026/openai-dev-day-dot-and-openais-product-transition-sign-in-with-chatgpt/)** - score 14, paid Update, teaser only; relates to AVGO;GOOGL;H1
+- 2026-11-18 **[Nvidia Earnings; Office Convergence; OS Wars, AI Edition](https://stratechery.com/2026/nvidia-earnings-office-convergence-os-wars-ai-edition/)** - score 14, paid Update, teaser only; relates to NVDA, AVGO;GOOGL;H1;NVDA
 
 ## Older background (top 15)
 
