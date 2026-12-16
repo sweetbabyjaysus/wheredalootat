@@ -1,6 +1,6 @@
-# Stratechery scan - 2026-12-15
+# Stratechery scan - 2026-12-16
 
-3010 posts indexed from stratechery.com. Scores weight matches on our companies and themes (`config/stratechery_watch.yaml`); titles count most. Paid Updates are scored on title + teaser only.
+3011 posts indexed from stratechery.com. Scores weight matches on our companies and themes (`config/stratechery_watch.yaml`); titles count most. Paid Updates are scored on title + teaser only.
 
 ## New since the last scan
 
@@ -26,13 +26,13 @@
 - 2026-12-03 **[An Interview With AWS CEO Matt Garman About AWS’s Past and Future](https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/)** - score 45.3, free, full text; relates to GOOGL;NVDA;ORCL;TSM, AVGO;GOOGL;H1;NVDA;ORCL;TSM
 - 2026-06-04 **[An Interview with Microsoft CEO Satya Nadella About Finding Core Competencies](https://stratechery.com/2026/an-interview-with-microsoft-ceo-satya-nadella-about-finding-core-competencies/)** - score 45.2, free, full text; relates to GOOGL;NVDA, AVGO;GOOGL;H1;NVDA;SPCX;TSLA
 - 2026-06-05 **[2026.23: Power Shifts](https://stratechery.com/2026/power-shifts/)** - score 44.3, free, full text; relates to GOOGL;NVDA;SPCX, AVGO;GOOGL;H1;H2;NVDA;SPCX;TSLA
-- 2025-12-16 **[An Interview with Rivian CEO RJ Scaringe About Building a Car Company and Autonomy](https://stratechery.com/2025/an-interview-with-rivian-ceo-rj-scaringe-about-building-a-car-company-and-autonomy/)** - score 43.7, free, full text; relates to GOOGL;NVDA;TSLA, GOOGL;H1;H2;NVDA;SPCX;TSLA
 - 2026-08-14 **[2026.33: The CapEx Train Keeps Rolling](https://stratechery.com/2026/the-capex-train-keeps-rolling/)** - score 41.8, free, full text; relates to 000660.KS;GOOGL;NVDA, 000660.KS;AVGO;GOOGL;H1;H2;NVDA
 - 2026-04-28 **[An Interview with OpenAI CEO Sam Altman and AWS CEO Matt Garman About Bedrock Managed Agents](https://stratechery.com/2026/an-interview-with-openai-ceo-sam-altman-and-aws-ceo-matt-garman-about-bedrock-managed-agents/)** - score 41.5, free, full text; relates to GOOGL, AVGO;GOOGL;H1
 - 2026-05-11 **[The Inference Shift](https://stratechery.com/2026/the-inference-shift/)** - score 40.6, free, full text; relates to NVDA;SPCX, AVGO;GOOGL;H1;H2;NVDA;SPCX;TSLA
-- 2026-10-29 **[An Interview with Palantir CTO Shyam Sankar About the AI Religious War](https://stratechery.com/2026/an-interview-with-palantir-cto-shyam-sankar-about-the-ai-religious-war/)** - score 39.5, free, full text; relates to GOOGL;NVDA, AVGO;BWXT;CCJ;GOOGL;H1;H2;LEU;NVDA;OKLO;SMR;SPCX;STDN;TSLA;XE;defense
 - 2026-03-31 **[Apple’s 50 Years of Integration](https://stratechery.com/2026/apples-50-years-of-integration/)** - score 39.5, free, full text; relates to GOOGL;NVDA, AVGO;GOOGL;H1;NVDA
+- 2026-10-29 **[An Interview with Palantir CTO Shyam Sankar About the AI Religious War](https://stratechery.com/2026/an-interview-with-palantir-cto-shyam-sankar-about-the-ai-religious-war/)** - score 39.5, free, full text; relates to GOOGL;NVDA, AVGO;BWXT;CCJ;GOOGL;H1;H2;LEU;NVDA;OKLO;SMR;SPCX;STDN;TSLA;XE;defense
 - 2026-09-21 **[Frontier Overhangs](https://stratechery.com/2026/frontier-overhangs/)** - score 39, free, full text; relates to GOOGL;NVDA, AVGO;GOOGL;H1;H2;NVDA;SPCX;TSLA
+- 2026-09-04 **[An Interview with OpenAI President Greg Brockman About Astra and Alignment](https://stratechery.com/2026/an-interview-with-openai-president-greg-brockman-about-astra-and-alignment/)** - score 39, free, full text; relates to NVDA, AVGO;GOOGL;H1;NVDA
 
 ## Paid Updates, last 12 months (top 25; scored on title + teaser)
 
@@ -59,8 +59,8 @@
 - 2026-02-10 **[Amazon Earnings, CapEx Concerns, Commodity AI](https://stratechery.com/2026/amazon-earnings-capex-concerns-commodity-ai/)** - score 15, paid Update, teaser only; relates to GOOGL, GOOGL;H1
 - 2026-01-13 **[Apple and Gemini, Foundation vs. Aggregation, Universal Commerce Protocol](https://stratechery.com/2026/apple-and-gemini-foundation-vs-aggregation-universal-commerce-protocol/)** - score 15, paid Update, teaser only; relates to GOOGL, GOOGL;H1
 - 2026-04-14 **[OpenAI’s Memos, Frontier, Amazon and Anthropic](https://stratechery.com/2026/openais-memos-frontier-amazon-and-anthropic/)** - score 14.8, paid Update, teaser only; relates to AVGO;GOOGL;H1
+- 2026-01-14 **[Meta Compute, The Meta-OpenAI Battle, The Reality Labs Sacrifice](https://stratechery.com/2026/meta-compute-the-meta-openai-battle-the-reality-labs-sacrifice/)** - score 14, paid Update, teaser only; relates to AVGO;GOOGL;H1
 - 2026-09-30 **[OpenAI Dev Day, Dot and OpenAI’s Product Transition, Sign In With ChatGPT](https://stratechery.com/2026/openai-dev-day-dot-and-openais-product-transition-sign-in-with-chatgpt/)** - score 14, paid Update, teaser only; relates to AVGO;GOOGL;H1
-- 2026-11-18 **[Nvidia Earnings; Office Convergence; OS Wars, AI Edition](https://stratechery.com/2026/nvidia-earnings-office-convergence-os-wars-ai-edition/)** - score 14, paid Update, teaser only; relates to NVDA, AVGO;GOOGL;H1;NVDA
 
 ## Older background (top 15)
 
