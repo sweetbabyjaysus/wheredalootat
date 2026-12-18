@@ -1,10 +1,10 @@
-# Stratechery scan - 2026-12-17
+# Stratechery scan - 2026-12-18
 
-3012 posts indexed from stratechery.com. Scores weight matches on our companies and themes (`config/stratechery_watch.yaml`); titles count most. Paid Updates are scored on title + teaser only.
+3014 posts indexed from stratechery.com. Scores weight matches on our companies and themes (`config/stratechery_watch.yaml`); titles count most. Paid Updates are scored on title + teaser only.
 
 ## New since the last scan
 
-- 2026-12-17 **[An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce](https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/)** - score 46.4, free, full text; relates to GOOGL, AVGO;GOOGL;H1;H2;defense
+- none above score 15
 
 ## Free articles and interviews, last 12 months (top 25)
 
@@ -18,7 +18,6 @@
 - 2026-01-26 **[TSMC Risk](https://stratechery.com/2026/tsmc-risk/)** - score 64.6, free, full text; relates to GOOGL;NVDA;TSM, AVGO;BWXT;CCJ;GOOGL;H1;H2;LEU;NVDA;OKLO;SMR;STDN;TSM;XE
 - 2026-11-16 **[Obituaries](https://stratechery.com/2026/obituaries/)** - score 62, free, full text; relates to GOOGL;NVDA;TSM, AVGO;GOOGL;H1;H2;NVDA;TSM;defense
 - 2026-03-16 **[Agents Over Bubbles](https://stratechery.com/2026/agents-over-bubbles/)** - score 55.9, free, full text; relates to GOOGL;NVDA;ORCL, AVGO;GOOGL;H1;H2;NVDA;ORCL
-- 2025-12-18 **[The 2025 Stratechery Year in Review](https://stratechery.com/2025/the-2025-stratechery-year-in-review/)** - score 55.8, free, full text; relates to GOOGL;NVDA;SPCX;TSM, AVGO;GOOGL;H1;H2;NVDA;SPCX;TSLA;TSM;defense
 - 2026-04-13 **[Mythos, Muse, and the Opportunity Cost of Compute](https://stratechery.com/2026/mythos-muse-and-the-opportunity-cost-of-compute/)** - score 54.9, free, full text; relates to GOOGL;TSM, AVGO;GOOGL;H1;TSM
 - 2026-03-02 **[Anthropic and Alignment](https://stratechery.com/2026/anthropic-and-alignment/)** - score 50.9, free, full text; relates to GOOGL;NVDA;TSM, AVGO;BWXT;CCJ;GOOGL;H1;LEU;NVDA;OKLO;SMR;SPCX;STDN;TSLA;TSM;XE;defense
 - 2026-03-17 **[An Interview with Nvidia CEO Jensen Huang About Accelerated Computing](https://stratechery.com/2026/an-interview-with-nvidia-ceo-jensen-huang-about-accelerated-computing/)** - score 49.9, free, full text; relates to NVDA;TSLA, AVGO;GOOGL;H1;NVDA;SPCX;TSLA
@@ -30,9 +29,10 @@
 - 2026-08-14 **[2026.33: The CapEx Train Keeps Rolling](https://stratechery.com/2026/the-capex-train-keeps-rolling/)** - score 41.8, free, full text; relates to 000660.KS;GOOGL;NVDA, 000660.KS;AVGO;GOOGL;H1;H2;NVDA
 - 2026-04-28 **[An Interview with OpenAI CEO Sam Altman and AWS CEO Matt Garman About Bedrock Managed Agents](https://stratechery.com/2026/an-interview-with-openai-ceo-sam-altman-and-aws-ceo-matt-garman-about-bedrock-managed-agents/)** - score 41.5, free, full text; relates to GOOGL, AVGO;GOOGL;H1
 - 2026-05-11 **[The Inference Shift](https://stratechery.com/2026/the-inference-shift/)** - score 40.6, free, full text; relates to NVDA;SPCX, AVGO;GOOGL;H1;H2;NVDA;SPCX;TSLA
-- 2026-03-31 **[Apple’s 50 Years of Integration](https://stratechery.com/2026/apples-50-years-of-integration/)** - score 39.5, free, full text; relates to GOOGL;NVDA, AVGO;GOOGL;H1;NVDA
 - 2026-10-29 **[An Interview with Palantir CTO Shyam Sankar About the AI Religious War](https://stratechery.com/2026/an-interview-with-palantir-cto-shyam-sankar-about-the-ai-religious-war/)** - score 39.5, free, full text; relates to GOOGL;NVDA, AVGO;BWXT;CCJ;GOOGL;H1;H2;LEU;NVDA;OKLO;SMR;SPCX;STDN;TSLA;XE;defense
+- 2026-03-31 **[Apple’s 50 Years of Integration](https://stratechery.com/2026/apples-50-years-of-integration/)** - score 39.5, free, full text; relates to GOOGL;NVDA, AVGO;GOOGL;H1;NVDA
 - 2026-09-21 **[Frontier Overhangs](https://stratechery.com/2026/frontier-overhangs/)** - score 39, free, full text; relates to GOOGL;NVDA, AVGO;GOOGL;H1;H2;NVDA;SPCX;TSLA
+- 2026-09-04 **[An Interview with OpenAI President Greg Brockman About Astra and Alignment](https://stratechery.com/2026/an-interview-with-openai-president-greg-brockman-about-astra-and-alignment/)** - score 39, free, full text; relates to NVDA, AVGO;GOOGL;H1;NVDA
 
 ## Paid Updates, last 12 months (top 25; scored on title + teaser)
 
@@ -59,8 +59,8 @@
 - 2026-02-10 **[Amazon Earnings, CapEx Concerns, Commodity AI](https://stratechery.com/2026/amazon-earnings-capex-concerns-commodity-ai/)** - score 15, paid Update, teaser only; relates to GOOGL, GOOGL;H1
 - 2026-01-13 **[Apple and Gemini, Foundation vs. Aggregation, Universal Commerce Protocol](https://stratechery.com/2026/apple-and-gemini-foundation-vs-aggregation-universal-commerce-protocol/)** - score 15, paid Update, teaser only; relates to GOOGL, GOOGL;H1
 - 2026-04-14 **[OpenAI’s Memos, Frontier, Amazon and Anthropic](https://stratechery.com/2026/openais-memos-frontier-amazon-and-anthropic/)** - score 14.8, paid Update, teaser only; relates to AVGO;GOOGL;H1
+- 2026-01-14 **[Meta Compute, The Meta-OpenAI Battle, The Reality Labs Sacrifice](https://stratechery.com/2026/meta-compute-the-meta-openai-battle-the-reality-labs-sacrifice/)** - score 14, paid Update, teaser only; relates to AVGO;GOOGL;H1
 - 2026-09-30 **[OpenAI Dev Day, Dot and OpenAI’s Product Transition, Sign In With ChatGPT](https://stratechery.com/2026/openai-dev-day-dot-and-openais-product-transition-sign-in-with-chatgpt/)** - score 14, paid Update, teaser only; relates to AVGO;GOOGL;H1
-- 2026-11-18 **[Nvidia Earnings; Office Convergence; OS Wars, AI Edition](https://stratechery.com/2026/nvidia-earnings-office-convergence-os-wars-ai-edition/)** - score 14, paid Update, teaser only; relates to NVDA, AVGO;GOOGL;H1;NVDA
 
 ## Older background (top 15)
 
@@ -78,4 +78,4 @@
 - 2020-09-15 **[Nvidia’s Integration Dreams](https://stratechery.com/2020/nvidias-integration-dreams/)** - score 56.3, free, full text; relates to NVDA;TSM, GOOGL;H1;H2;NVDA;SPCX;TSLA;TSM
 - 2024-05-29 **[AI Integration and Modularization](https://stratechery.com/2024/ai-integration-and-modularization/)** - score 56, free, full text; relates to GOOGL;NVDA, AVGO;GOOGL;H1;NVDA;SPCX;TSLA
 - 2024-02-26 **[Gemini and Google’s Culture](https://stratechery.com/2024/gemini-and-googles-culture/)** - score 56, free, full text; relates to GOOGL, AVGO;GOOGL;H1
-- 2025-11-05 **[The Benefits of Bubbles](https://stratechery.com/2025/the-benefits-of-bubbles/)** - score 55.7, free, full text; relates to GOOGL;NVDA;TSM, AVGO;BWXT;CCJ;GOOGL;H1;H2;LEU;NVDA;OKLO;SMR;STDN;TSM;XE
+- 2025-12-18 **[The 2025 Stratechery Year in Review](https://stratechery.com/2025/the-2025-stratechery-year-in-review/)** - score 55.8, free, full text; relates to GOOGL;NVDA;SPCX;TSM, AVGO;GOOGL;H1;H2;NVDA;SPCX;TSLA;TSM;defense
