@@ -1,4 +1,4 @@
-# Stratechery scan - 2026-12-19
+# Stratechery scan - 2026-12-20
 
 3014 posts indexed from stratechery.com. Scores weight matches on our companies and themes (`config/stratechery_watch.yaml`); titles count most. Paid Updates are scored on title + teaser only.
 
