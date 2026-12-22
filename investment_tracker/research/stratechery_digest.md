@@ -1,10 +1,10 @@
-# Stratechery scan - 2026-12-21
+# Stratechery scan - 2026-12-22
 
-3015 posts indexed from stratechery.com. Scores weight matches on our companies and themes (`config/stratechery_watch.yaml`); titles count most. Paid Updates are scored on title + teaser only.
+3016 posts indexed from stratechery.com. Scores weight matches on our companies and themes (`config/stratechery_watch.yaml`); titles count most. Paid Updates are scored on title + teaser only.
 
 ## New since the last scan
 
-- 2026-12-21 **[The 2026 Stratechery Year in Review](https://stratechery.com/2026/the-2026-stratechery-year-in-review/)** - score 62.3, free, full text; relates to GOOGL;NVDA;SPCX;TSM, AVGO;GOOGL;H1;H2;NVDA;SPCX;TSLA;TSM;defense
+- none above score 15
 
 ## Free articles and interviews, last 12 months (top 25)
 
